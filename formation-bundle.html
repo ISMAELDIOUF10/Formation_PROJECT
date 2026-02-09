@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bundle | NexGen.io</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script type="module" src="js/app.js" defer></script>
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="logo">NexGen<span>.io</span></a>
+        <ul class="nav-links">
+            <li><a href="formations.html">Formations</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <a href="formations.html" class="btn btn-primary" style="padding: 0.6rem 1.2rem; font-size: 0.9rem;">Retour</a>
+    </nav>
+
+    <section class="hero">
+        <span class="tag" style="background: var(--accent); color: white; border:none; position:static; display:inline-block; margin-bottom:1rem;">Offre Limitée</span>
+        <h1>La Chaîne de Valeur <span class="gradient-text">Complète</span></h1>
+        <p>Comprendre toute la chaîne de valeur d’un projet digital : conception, livraison et suivi de performance.</p>
+        
+        <div style="margin: 3rem auto; max-width: 500px; background: var(--card-bg); padding: 2rem; border-radius: 20px; border: 1px solid var(--border);">
+            <h3>Simulateur de Projet</h3>
+            <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 1.5rem;">Les montants affichés sont des <strong>simulations pédagogiques</strong>.</p>
+            
+            <div style="margin-bottom: 1.5rem; text-align: left;">
+                <label style="display:block; margin-bottom:0.5rem;">Projets livrés / mois</label>
+                <input type="range" id="site-count" min="1" max="5" value="2" style="width:100%;">
+                <div style="text-align:right; font-weight:bold; margin-top:0.5rem;"><span id="site-val">2</span> projets</div>
+            </div>
+            
+            <div style="margin-bottom: 1.5rem; text-align: left;">
+                <label style="display:block; margin-bottom:0.5rem;">Valeur moyenne (€)</label>
+                <input type="number" id="site-price" value="1200" style="width:100%; padding:0.8rem; background:rgba(0,0,0,0.3); border:1px solid var(--border); color:white; border-radius:8px;">
+            </div>
+            
+            <div style="padding: 1rem; background: rgba(255,255,255,0.05); border-radius: 12px; text-align: center;">
+                <div style="font-size: 2rem; font-weight: bold; color: var(--primary);" id="total-revenue">2 400 €</div>
+                <div style="font-size: 0.8rem; color: var(--text-muted);">Chiffre d'affaires théorique</div>
+            </div>
+        </div>
+        
+        <div style="margin-bottom: 2rem;">
+             <span style="font-size: 2.5rem; font-weight: bold;">699 €</span> 
+             <span style="text-decoration: line-through; color: var(--text-muted);">798 €</span>
+        </div>
+
+        <a href="VOTRE_LIEN_STRIPE_BUNDLE" class="btn btn-primary" style="width: 100%; max-width: 300px;">Obtenir le Bundle (-20%)</a>
+
+        <div class="trust-flow">
+            <div class="trust-step">💻 Site</div>
+            <div class="trust-arrow">→</div>
+            <div class="trust-step"><span class="icon-stripe">Stripe</span> Checkout</div>
+            <div class="trust-arrow">→</div>
+            <div class="trust-step"><span class="icon-check">✔</span> Accès immédiat</div>
+        </div>
+
+    </section>
+
+    <script>
+        const range = document.getElementById('site-count');
+        const price = document.getElementById('site-price');
+        const display = document.getElementById('total-revenue');
+        const valDisplay = document.getElementById('site-val');
+
+        function calc() {
+            if(!range || !price) return;
+            const total = range.value * price.value;
+            display.innerText = new Intl.NumberFormat('fr-FR', { style: 'currency', currency: 'EUR' }).format(total);
+            valDisplay.innerText = range.value;
+        }
+        if(range) { range.addEventListener('input', calc); price.addEventListener('input', calc); }
+    </script>
+
+    <footer><p>&copy; 2026 NexGen Academy.</p></footer>
+    <div id="chat-toggle" class="chatbot-float">💬</div><div id="chat-window" class="chatbot-window">...</div>
+</body>
+</html>

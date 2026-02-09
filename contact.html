@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | NexGen.io</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script type="module" src="js/app.js" defer></script>
+    <style>
+        .form-group { margin-bottom: 1.5rem; }
+        label { display: block; margin-bottom: 0.5rem; font-weight: 500; color: var(--text-muted); }
+        input, select, textarea {
+            width: 100%; padding: 1rem; 
+            background: rgba(0,0,0,0.3); border: 1px solid var(--border); border-radius: 8px;
+            color: white; font-family: inherit; font-size: 1rem; outline: none; transition: 0.3s;
+        }
+        input:focus { border-color: var(--primary); }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="logo">NexGen<span>.io</span></a>
+        <ul class="nav-links">
+            <li><a href="formations.html">Formations</a></li>
+            <li><a href="contact.html" style="color:var(--primary-glow)">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="container" style="max-width: 600px; padding-top: 120px;">
+        <div class="card">
+            <h1 style="margin-bottom: 1rem; font-size: 2rem;">Contactez-nous</h1>
+            <p style="margin-bottom: 2rem; color: var(--text-muted);">Une question sur une formation ? Un doute sur votre profil ? Contactez-nous pour obtenir des informations factuelles et adaptées à votre situation.</p>
+            
+            <form data-validate>
+                <input type="text" name="website_url" style="display:none;" tabindex="-1" autocomplete="off">
+                
+                <div class="form-group">
+                    <label>Nom complet</label>
+                    <input type="text" required>
+                </div>
+                
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Sujet</label>
+                    <select required>
+                        <option value="">Choisir...</option>
+                        <option value="ia">Formation Sites IA</option>
+                        <option value="data">Formation DataLight</option>
+                        <option value="other">Autre demande</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Message</label>
+                    <textarea rows="5" required></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary" style="width:100%;">Envoyer le message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer><p>&copy; 2026 NexGen Academy.</p></footer>
+    <div id="chat-toggle" class="chatbot-float">💬</div><div id="chat-window" class="chatbot-window">...</div>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+    "config": {
+        "botName": "Assistant NexGen",
+        "welcomeMessage": "Bonjour ! Je suis l'IA de NexGen. Posez-moi une question sur nos formations (Prix, Programme, Durée...)."
+    },
+    "intents": [
+        { "triggers": ["prix", "tarif", "coût", "combien", "payer"], "response": "Nos formations commencent à 299€ pour DataLight et 499€ pour Sites IA. Le bundle complet est à 699€ (-20%)." },
+        { "triggers": ["ia", "site", "web", "création"], "response": "La formation Sites IA vous apprend à générer des sites pro en moins de 3h avec Midjourney, GPT-4 et Relume. <a href='formation-sites-ia.html'>Voir le programme</a>." },
+        { "triggers": ["data", "datalight", "dashboard", "kpi"], "response": "DataLight est une masterclass pour connecter vos revenus à un dashboard unique." },
+        { "triggers": ["contact", "humain", "parler"], "response": "Contactez notre équipe via le formulaire. <a href='contact.html'>Cliquez ici</a>." },
+        { "triggers": ["bonjour", "salut"], "response": "Bonjour ! 👋 Comment puis-je vous aider ?" }
+    ],
+    "default": "Je ne suis pas sûr de comprendre. Essayez des mots clés comme 'Prix', 'IA' ou 'Contact'."
+}

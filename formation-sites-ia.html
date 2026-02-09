@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sites IA | NexGen.io</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script type="module" src="js/app.js" defer></script>
+    <style>
+        details { background: var(--card-bg); margin-bottom: 1rem; border-radius: 12px; border: 1px solid var(--border); overflow: hidden; }
+        summary { padding: 1.5rem; cursor: pointer; font-weight: 600; display: flex; justify-content: space-between; list-style: none; }
+        .details-content { padding: 1.5rem; border-top: 1px solid var(--border); color: var(--text-muted); background: rgba(0,0,0,0.2); }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="logo">NexGen<span>.io</span></a>
+        <ul class="nav-links">
+            <li><a href="formations.html">Formations</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <a href="formations.html" class="btn btn-primary" style="padding: 0.6rem 1.2rem; font-size: 0.9rem;">Retour</a>
+    </nav>
+
+    <section class="hero hero-split" style="text-align: left; display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center;">
+        <div>
+            <span class="tag" style="position:relative; top:0; right:0; margin-bottom:1rem; display:inline-block;">Production Web</span>
+            <h1 style="font-size: clamp(2.5rem, 4vw, 3.5rem);">Sites Web <span class="gradient-text">Générés par IA</span></h1>
+            <p>Apprenez à utiliser l’intelligence artificielle comme outil d’assistance pour concevoir des sites web professionnels.</p>
+            
+            <div style="margin: 2rem 0; font-size: 1.5rem; font-weight: bold;">
+                499 € <span style="font-size: 1rem; color: var(--text-muted); font-weight: normal;">/ accès à vie</span>
+            </div>
+
+            <a href="VOTRE_LIEN_STRIPE_IA" class="btn btn-primary" style="width: 100%; max-width: 300px;">Acheter la formation</a>
+            
+            <div class="trust-flow">
+                <div class="trust-step">💻 Site</div>
+                <div class="trust-arrow">→</div>
+                <div class="trust-step"><span class="icon-stripe">Stripe</span> Checkout</div>
+                <div class="trust-arrow">→</div>
+                <div class="trust-step"><span class="icon-check">✔</span> Accès immédiat</div>
+            </div>
+            
+            <p style="font-size: 0.8rem; color: var(--text-muted); margin-top:1rem;">🟢 La formation transmet des méthodes, les revenus dépendent de votre implication.</p>
+        </div>
+        <div>
+            <img src="https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?auto=format&fit=crop&w=800&q=80" alt="Web Design" style="border-radius: 20px; box-shadow: 0 20px 50px rgba(0,0,0,0.5);">
+        </div>
+    </section>
+
+    <section class="container" style="max-width: 800px;">
+        <div class="section-title"><h2>Le Programme</h2></div>
+        <details><summary>Module 1 : Environnement & Outils</summary><div class="details-content">Rôle de l’IA, outils no-code, limites techniques.</div></details>
+        <details><summary>Module 2 : Structure & Contenu</summary><div class="details-content">Génération de contenus, accessibilité et UX.</div></details>
+        <details><summary>Module 3 : Intégration & Qualité</summary><div class="details-content">Code HTML/CSS, SEO, mobile.</div></details>
+        <details><summary>Module 4 : Mise en situation</summary><div class="details-content">Présenter une offre, estimer une prestation.</div></details>
+    </section>
+
+    <footer><p>&copy; 2026 NexGen Academy.</p></footer>
+    <div id="chat-toggle" class="chatbot-float">💬</div><div id="chat-window" class="chatbot-window">...</div>
+</body>
+</html>

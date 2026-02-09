@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DataLight | NexGen.io</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script type="module" src="js/app.js" defer></script>
+    <style>
+        details { background: var(--card-bg); margin-bottom: 1rem; border-radius: 12px; border: 1px solid var(--border); }
+        summary { padding: 1.5rem; cursor: pointer; font-weight: 600; list-style: none; }
+        .details-content { padding: 1.5rem; color: var(--text-muted); }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="logo">NexGen<span>.io</span></a>
+        <ul class="nav-links">
+            <li><a href="formations.html">Formations</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <a href="formations.html" class="btn btn-primary" style="padding: 0.6rem 1.2rem; font-size: 0.9rem;">Retour</a>
+    </nav>
+
+    <section class="hero" style="max-width: 800px; margin: 0 auto;">
+        <span class="tag" style="position:static; display:inline-block; margin-bottom:1rem; background: rgba(56, 189, 248, 0.2); color: #38bdf8; border-color: #38bdf8;">Business Intelligence</span>
+        <h1>Apprenez à <span style="color: #38bdf8;">observer</span> et comprendre.</h1>
+        <p>DataLight est une approche pédagogique inspirée de la business intelligence simplifiée.</p>
+        
+        <div style="margin-top: 2rem;">
+            <div style="font-size: 1.5rem; font-weight: bold; margin-bottom: 1rem;">
+                299 € <span style="font-size: 1rem; color: var(--text-muted); font-weight: normal;">/ accès à vie</span>
+            </div>
+
+            <a href="VOTRE_LIEN_STRIPE_DATA" class="btn btn-primary">Accéder à la Masterclass</a>
+            
+            <div class="trust-flow">
+                <div class="trust-step">💻 Site</div>
+                <div class="trust-arrow">→</div>
+                <div class="trust-step"><span class="icon-stripe">Stripe</span> Checkout</div>
+                <div class="trust-arrow">→</div>
+                <div class="trust-step"><span class="icon-check">✔</span> Accès immédiat</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container" style="max-width: 800px;">
+        <h2 class="section-title">Curriculum Réaliste</h2>
+        <details><summary>1. Architecture de données</summary><div class="details-content">Sources, ETL léger et limites no-code.</div></details>
+        <details><summary>2. Connexions API</summary><div class="details-content">APIs REST, sécurité, fiabilité.</div></details>
+        <details><summary>3. Visualisation</summary><div class="details-content">Tableaux de bord lisibles, indicateurs.</div></details>
+        <div style="margin-top: 1rem; font-size: 0.9rem; color: var(--text-muted);">⚠️ La donnée aide à décider, elle ne décide pas à votre place.</div>
+    </section>
+
+    <footer><p>&copy; 2026 NexGen Academy.</p></footer>
+    <div id="chat-toggle" class="chatbot-float">💬</div><div id="chat-window" class="chatbot-window">...</div>
+</body>
+</html>
